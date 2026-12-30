@@ -1,5 +1,7 @@
 # Task Manager on Amazon EKS
 
+Looked after by the Aviz Mart team.
+
 The class example of Aviz Academy for GitHub Actions and Amazon EKS: one push builds, scans and deploys an application of five services.
 
 Lab guide: *DevOps Handbook*, Chapter 35. The commands are in [steps.txt](steps.txt).
