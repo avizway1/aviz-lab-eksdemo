@@ -43,3 +43,5 @@ An EKS cluster, two servers and a load balancer are billed by the hour, also whe
 The passwords in `k8s/` are practice values. Real ones do not belong in Git.
 
 The first quick push.
+
+The second quick push.
