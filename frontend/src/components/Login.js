@@ -113,7 +113,7 @@ function Login() {
               <CardContent sx={{ p: 4 }}>
                 <Box sx={{ textAlign: 'center', mb: 3 }}>
                   <Typography variant="h4" component="h2" gutterBottom sx={{ color: 'primary.main' }}>
-                    Welcome to Aviz Mart
+                    Welcome Back
                   </Typography>
                   <Typography variant="body1" color="text.secondary">
                     Sign in to your account or create a new one

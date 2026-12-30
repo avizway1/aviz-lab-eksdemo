@@ -1,7 +1,5 @@
 # Task Manager on Amazon EKS
 
-Looked after by the Aviz Mart team.
-
 The class example of Aviz Academy for GitHub Actions and Amazon EKS: one push builds, scans and deploys an application of five services.
 
 Lab guide: *DevOps Handbook*, Chapter 35. The commands are in [steps.txt](steps.txt).
@@ -36,14 +34,12 @@ Inside the cluster also run MongoDB (users), PostgreSQL (tasks), Redis (notifica
 - An IAM role for GitHub Actions (rights: `github-role-policy.json`) with access to the namespace `task-management`
 - Three secrets in the repository: `AWS_ROLE_ARN`, `AWS_ACCOUNT_ID`, `EKS_CLUSTER_NAME`
 
+## The history
+
+The files are at the start of the lab, so you can do every step yourself. The commits in between are the pushes of Chapter 35, in the same order: a new welcome text, more CPU, a guard that really stops, and one deployment at a time. Look at one with `git show COMMIT`. The made-up keys in them are listed in `.gitleaksignore`.
+
 ## It costs money
 
 An EKS cluster, two servers and a load balancer are billed by the hour, also when nobody uses them. Delete everything after the lab: the last part of `steps.txt`.
 
 The passwords in `k8s/` are practice values. Real ones do not belong in Git.
-
-The first quick push.
-
-The second quick push.
-
-The third quick push.

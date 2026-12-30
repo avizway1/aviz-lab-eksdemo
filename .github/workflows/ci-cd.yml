@@ -27,10 +27,6 @@ on:
     branches: [main]
   workflow_dispatch:
 
-concurrency:
-  group: deploy-${{ github.ref }}
-  queue: max
-
 env:
   AWS_REGION: ap-south-1
 
@@ -182,7 +178,7 @@ jobs:
     needs: [detect-changes, build-push]
     # Run when: services were built successfully OR only k8s manifests changed
     if: |
-      !failure() && !cancelled() &&
+      always() &&
       needs.detect-changes.result == 'success' &&
       (needs.build-push.result == 'success' || needs.build-push.result == 'skipped') &&
       (needs.detect-changes.outputs.any-service == 'true' || needs.detect-changes.outputs.k8s == 'true')

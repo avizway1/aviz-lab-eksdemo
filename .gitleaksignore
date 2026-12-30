@@ -1,0 +1,5 @@
+# Made-up keys from the lab about a guard that really stops (DevOps Handbook, Chapter 35).
+# They were taken out again, but the history keeps them. They never opened anything.
+274d22a538e651f556f987eb9527d5c640c2418a:notification-service/server.js:generic-api-key:12
+d1856d930f011ab6732b53e407538430346d903a:notification-service/server.js:generic-api-key:11
+05d1d2ea1e9ab71e78548e95d1d75a9584550d19:k8s/configmap.yaml:generic-api-key:7

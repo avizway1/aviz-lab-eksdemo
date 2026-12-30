@@ -4,7 +4,7 @@ metadata:
   name: frontend
   namespace: task-management
 spec:
-  replicas: 2
+  replicas: 1
   selector:
     matchLabels:
       app: frontend
@@ -24,7 +24,7 @@ spec:
             cpu: "25m"
           limits:
             memory: "64Mi"
-            cpu: "500m"
+            cpu: "50m"
 ---
 apiVersion: v1
 kind: Service
