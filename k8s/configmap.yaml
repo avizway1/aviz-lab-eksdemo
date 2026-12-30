@@ -4,6 +4,7 @@ metadata:
   name: app-config
   namespace: task-management
 data:
+  MAIL_API_KEY: 'ktnhnhqvw8q32qnhrywmhb8gcgvfbr2j6grx9grq'
   NODE_ENV: "production"
   MONGODB_DB: "taskmanager"
   POSTGRES_DB: "taskmanager"
