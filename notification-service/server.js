@@ -8,9 +8,7 @@ require('dotenv').config();
 const notificationRoutes = require('./routes/notifications');
 
 const app = express();
-const MAIL_API_TOKEN = 'xiwfb8qhq6ibgbt3mzjcxt94x4t2ju9z79dh45te';
 const PORT = process.env.PORT || 3003;
-const MAIL_API_KEY = 'qyg9t4tw8xfd6itswdait4jyq5dvf23vdh8t6wrx';
 
 // Redis client
 const redisClient = redis.createClient({
