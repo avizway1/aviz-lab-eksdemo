@@ -27,6 +27,10 @@ on:
     branches: [main]
   workflow_dispatch:
 
+concurrency:
+  group: deploy-${{ github.ref }}
+  queue: max
+
 env:
   AWS_REGION: ap-south-1
 
