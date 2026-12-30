@@ -1,0 +1,38 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: task-management
+
+resources:
+  - namespace.yaml
+  - configmap.yaml
+  - secrets.yaml
+  - mongodb.yaml
+  - postgres.yaml
+  - redis.yaml
+  - user-service.yaml
+  - task-service.yaml
+  - notification-service.yaml
+  - analytics-service.yaml
+  - frontend.yaml
+  - jaeger.yaml
+  - ingress.yaml
+
+# 111122223333 stands for your account ID: the pipeline puts it in.
+# CI updates these tags via: kustomize edit set image task-management/<service>=<ecr-url>:<sha>
+images:
+  - name: task-management/frontend
+    newName: 111122223333.dkr.ecr.ap-south-1.amazonaws.com/aviz-lab-tasks/frontend
+    newTag: latest
+  - name: task-management/user-service
+    newName: 111122223333.dkr.ecr.ap-south-1.amazonaws.com/aviz-lab-tasks/user-service
+    newTag: latest
+  - name: task-management/task-service
+    newName: 111122223333.dkr.ecr.ap-south-1.amazonaws.com/aviz-lab-tasks/task-service
+    newTag: latest
+  - name: task-management/notification-service
+    newName: 111122223333.dkr.ecr.ap-south-1.amazonaws.com/aviz-lab-tasks/notification-service
+    newTag: latest
+  - name: task-management/analytics-service
+    newName: 111122223333.dkr.ecr.ap-south-1.amazonaws.com/aviz-lab-tasks/analytics-service
+    newTag: latest
