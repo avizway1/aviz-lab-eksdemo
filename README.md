@@ -41,3 +41,5 @@ Inside the cluster also run MongoDB (users), PostgreSQL (tasks), Redis (notifica
 An EKS cluster, two servers and a load balancer are billed by the hour, also when nobody uses them. Delete everything after the lab: the last part of `steps.txt`.
 
 The passwords in `k8s/` are practice values. Real ones do not belong in Git.
+
+The first quick push.
