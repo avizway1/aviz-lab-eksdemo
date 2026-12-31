@@ -1,5 +1,5 @@
 # Jaeger all-in-one (in-memory) — collector + query UI + storage in a single pod.
-# Suitable for demo/capstone use. Traces are held in memory and lost on pod restart.
+# Suitable for demo use. Traces are held in memory and lost on pod restart.
 apiVersion: apps/v1
 kind: Deployment
 metadata:

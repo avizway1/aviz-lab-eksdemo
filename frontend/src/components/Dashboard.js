@@ -544,7 +544,7 @@ function Dashboard() {
         }}
       >
         <Typography variant="body2" color="text.secondary">
-          Task Manager | Aviz Academy Capstone Project
+          Task Manager | Aviz Academy
         </Typography>
       </Box>
     </Box>

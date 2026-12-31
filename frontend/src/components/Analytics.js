@@ -337,7 +337,7 @@ export default function Analytics() {
       {/* footer */}
       <Box sx={{ py: 3, textAlign: 'center', borderTop: '1px solid', borderColor: 'divider', bgcolor: 'background.paper' }}>
         <Typography variant="body2" color="text.secondary">
-          Task Manager | Aviz Academy Capstone Project
+          Task Manager | Aviz Academy
         </Typography>
       </Box>
     </Box>
